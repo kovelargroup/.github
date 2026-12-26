@@ -72,6 +72,7 @@
 
 - **X (Twitter):** [@Bittelix](https://x.com/Bittelix)
 - **Telegram Bot:** [@BittelixBot](https://t.me/BittelixBot)
+- [Kovelar Group](https://kovelargroup.com/)
 - **Website:** [https://www.bittelix.com](https://www.bittelix.com)
 - **Email:** info@bittelix.com
 
